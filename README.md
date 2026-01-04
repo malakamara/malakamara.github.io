@@ -2,68 +2,53 @@
 
 Portfolio professionnel moderne avec thème IA, Data, violet et bleu.
 
-## Caractéristiques
+## About Me 👋
 
-- **Design moderne** avec thème violet/bleu
-- **Responsive** - Compatible mobile, tablette et desktop
-- **Animations fluides** et effets interactifs
-- **Thème sombre** optimisé pour la lecture
-- **Sections complètes** : À propos, Expérience, Compétences, Projets, Certificats
+Étudiante en **Data Science et Intelligence Artificielle**, passionnée, motivée et curieuse. Je souhaite mettre à profit mes compétences en analyse de données, machine learning et intelligence artificielle pour contribuer à la résolution de problématiques concrètes et au développement de solutions innovantes à forte valeur ajoutée, tout en consolidant mon expérience professionnelle.
 
-## Structure des fichiers
+**Actuellement** : 3ᵉ année Cycle Ingénieur en Data & Intelligence Artificielle à l'École Polytechnique de Sousse
 
-```
-Eamen_cv/
-├── index.html      # Structure HTML principale
-├── style.css       # Styles CSS avec thème violet/bleu
-├── script.js       # Interactivité et animations
-└── README.md       # Documentation
-```
+## Mes Intérêts 🎯
+
+- 🧠 **Intelligence Artificielle** - Développement de modèles prédictifs et systèmes intelligents
+- 📊 **Data Science** - Analyse de données, visualisation et extraction d'insights
+- 🤖 **Machine Learning** - Classification, régression, optimisation de modèles
+- 🏥 **IA appliquée à la santé** - Solutions innovantes pour le domaine médical
+- 🔬 **Deep Learning** - Réseaux de neurones et architectures avancées
+- 💬 **NLP (Natural Language Processing)** - Traitement du langage naturel
+- 🌐 **Microservices & Architecture** - Développement d'applications distribuées
+- 📈 **Analyse prédictive** - Modélisation et prévision à partir de données
+
+## Contact 📧
+
+- **Email** : malekamara02@gmail.com
+- **LinkedIn** : [linkedin.com/in/malekamara](https://linkedin.com/in/malekamara)
+- **Téléphone** : +216 99 584 469
+
+---
 
 ## Utilisation
 
 1. Ouvrez `index.html` dans votre navigateur web
 2. Aucune installation requise - fonctionne directement
 
-## Sections du portfolio
+## Structure des fichiers
 
-- **Hero** - Section d'accueil avec présentation
-- **À propos** - Profil et parcours scolaire
-- **Expérience** - Toutes les expériences professionnelles
-- **Compétences** - Langages, frameworks et outils
-- **Projets** - Projets réalisés
-- **Certificats** - Certifications obtenues
-- **Langues & Bénévolat** - Informations supplémentaires
-- **Contact** - Coordonnées et liens
+```
+Portfolio/
+├── index.html      # Structure HTML principale
+├── style.css       # Styles CSS avec thème violet/bleu
+├── script.js       # Interactivité et animations
+└── README.md       # Documentation
+```
 
-## Personnalisation
+## Caractéristiques
 
-### Couleurs principales
-- Violet: `#6C5CE7`
-- Bleu: `#0984E3`
-- Fond sombre: `#0A0E27`
-
-Les couleurs peuvent être modifiées dans les variables CSS au début du fichier `style.css`.
-
-## Responsive
-
-Le portfolio est entièrement responsive et s'adapte à :
-- Mobile (< 480px)
-- Tablette (480px - 768px)
-- Desktop (> 768px)
-
-## Compatibilité
-
-- Chrome/Edge (dernières versions)
-- Firefox (dernières versions)
-- Safari (dernières versions)
-
-## Notes
-
-- Les icônes utilisent Font Awesome (CDN)
-- Les polices utilisent Google Fonts (Inter)
-- Aucune dépendance externe requise pour le fonctionnement de base
+- **Design moderne** avec thème violet/bleu
+- **Responsive** - Compatible mobile, tablette et desktop
+- **Animations fluides** et effets interactifs
+- **Thème sombre** optimisé pour la lecture
 
 ---
 
-**Créé pour Malak Amara**
+**Créé pour Malak Amara** 🚀
